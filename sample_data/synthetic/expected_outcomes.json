@@ -1,0 +1,65 @@
+{
+  "disclaimer": "SYNTHETIC \u2014 NOT OFFICIAL NHAI DATA",
+  "summary": {
+    "pdf_records_count": 6,
+    "excel_records_count": 7,
+    "matched_count": 4,
+    "ambiguous_count": 1,
+    "missing_count": 2,
+    "confirmed_conflicts_count": 7
+  },
+  "expected_cases": [
+    {
+      "structure_id": "MJB-01",
+      "outcome": "clean_match_after_unit_normalization",
+      "expected_findings": 0
+    },
+    {
+      "structure_id": "MNB-02",
+      "outcome": "confirmed_conflicts",
+      "expected_rules": [
+        "CHECK_CHAINAGE_CONFLICT",
+        "CHECK_STRUCTURE_TYPE_CONFLICT",
+        "CHECK_LENGTH_CONFLICT",
+        "CHECK_WIDTH_CONFLICT",
+        "CHECK_SPAN_COUNT_CONFLICT",
+        "CHECK_SPAN_ARRANGEMENT_CONFLICT"
+      ]
+    },
+    {
+      "structure_id": "BOX-03",
+      "outcome": "uncertain_missing_unit",
+      "expected_rules": [
+        "CHECK_LENGTH_UNCERTAIN_UNIT"
+      ]
+    },
+    {
+      "structure_id": "PIPE-04",
+      "outcome": "missing_in_excel_schedule",
+      "expected_rules": [
+        "CHECK_MISSING_IN_SCHEDULE"
+      ]
+    },
+    {
+      "structure_id": "VUP-05",
+      "outcome": "missing_in_pdf_report",
+      "expected_rules": [
+        "CHECK_MISSING_IN_REPORT"
+      ]
+    },
+    {
+      "structure_id": "MNB-06",
+      "outcome": "ambiguous_duplicate_id",
+      "expected_rules": [
+        "AMBIGUOUS_STRUCTURE_ID_MATCH"
+      ]
+    },
+    {
+      "structure_id": "CUL-07",
+      "outcome": "matched_via_chainage_with_length_conflict",
+      "expected_rules": [
+        "CHECK_LENGTH_CONFLICT"
+      ]
+    }
+  ]
+}
